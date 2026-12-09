@@ -1,4 +1,4 @@
-namespace Ragent.Reflection;
+namespace Ragent.Attributes;
 
 [AttributeUsage(AttributeTargets.Parameter)]
 public class ToolParam: Attribute {

@@ -1,4 +1,4 @@
-namespace Ragent.Reflection;
+namespace Ragent.Tooling;
 
 public class ToolResult<T>(
     EResponseStatus status,

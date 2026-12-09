@@ -1,4 +1,4 @@
-namespace Ragent.Reflection;
+namespace Ragent.Tooling;
 
 /// <summary>
 /// Class to hold simple information about a tool, used to give tool information to the agent. 
